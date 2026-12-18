@@ -1,19 +1,19 @@
-# theme.toml for the Vex Hugo theme
+# theme.toml for Vex for Apps, a fork of the Vex Hugo theme
 
-name = "Vex"
-license = "CC-BY-3.0"
-licenselink = "https://github.com/themefisher/vex-hugo/blob/master/LICENSE"
-description = "Vex by Themefisher ported to Hugo"
-homepage = "https://themefisher.com/hugo-themes/"
-tags = ["onepage", "bootstrap", "product", "themefisher"]
+name = "Vex for Apps"
+license = "CC-BY-3.0 (original theme) and MIT (fork changes)"
+licenselink = "https://github.com/vichudson1/vex-for-apps/blob/main/README.md#license"
+description = "App landing page theme for Hugo. A fork of Vex by Themefisher."
+homepage = "https://github.com/vichudson1/vex-for-apps"
+tags = ["onepage", "bootstrap", "product", "app", "landing"]
 features = ["onepage", "product"]
 min_version = 0.16
 
 [author]
-  name = "Giacomo Mariani (@karjudev) for Themefisher"
-  homepage = "https://themefisher.com/"
+  name = "Vic Hudson"
+  homepage = "https://github.com/vichudson1"
 
 [original]
-  name = "Vex"
-  homepage = "https://themefisher.com/products/vex-bootstrap4-product-landing-page-website-template/"
-  repo = ""
+  author = "Themefisher (Hugo port by Giacomo Mariani, @karjudev)"
+  homepage = "https://themefisher.com/hugo-themes/"
+  repo = "https://github.com/themefisher/vex-hugo"

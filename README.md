@@ -1,69 +1,38 @@
-<div align="center">
+# Vex for Apps
 
-# [Vex Hugo](https://themefisher.com/hugo-themes/)
-<img src="https://user-images.githubusercontent.com/37659754/54080628-86bb1c00-431e-11e9-9094-b69cff97a5e9.gif" alt="screenshot" width="100%">
+A Hugo theme for app landing pages. It's a fork of [Vex Hugo](https://github.com/themefisher/vex-hugo) by [Themefisher](https://themefisher.com), tuned for one-page iPhone app sites.
 
-</div>
+**Status:** just forked. Work in progress.
 
-Vex is a product landing page theme/template created by [Themefisher] based on the latest [Bootstrap 4](https://getbootstrap.com/) framework.
-It is fully responsive and beautifully crafted with Product Showcase, Testimonials and Email Subscription sections.
-See https://themefisher.com/products/vex-bootstrap4-product-landing-page-website-template/ for more information.
+## Plans
 
+- Works on current Hugo (fixes for removed templates like the old Google Analytics one)
+- Self-hosted assets: no outside CDNs, no trackers
+- Real dark mode with `prefers-color-scheme`
+- Brand color as a site setting
+- App page sections: screenshots, features, privacy, support
 
-## Table of Contents
+See `CHANGELOG.md` for what's done.
 
-- [Demo](#demo)
-- [Installation](#installation)
-- [Main Features](#main-features)
-- [Reporting Issues](#reporting-issues)
-- [Technical Support or Questions](#technical-support-or-questions)
-- [Licensing](#licensing)
-- [More Hugo Themes](https://themefisher.com/hugo-themes/)
+## Using it
 
-## Demo
-[Live Demo](https://themes.gohugo.io/theme/vex-hugo/).
-
-## Installation
-
-Navigate to your themes folder in your Hugo site and use the following commands:
+Add it to your Hugo site as a submodule:
 
 ```
-$ mkdir themes
-$ cd themes
-$ git clone git@github.com:themefisher/vex-hugo.git
+git submodule add https://github.com/vichudson1/vex-for-apps.git themes/vex-for-apps
 ```
 
-## Main features
+Then set `theme = "vex-for-apps"` in your site config.
 
-* Fully Responsive Ready.
-* Powered by bootstrap 4 framework.
-* Product Showcase
-* Email Subscription Section
-* Documented codes.
+Tip: don't edit theme files. Copy any file you need to change into your site's own `layouts/` or `static/` folder. Hugo uses your copy first, so theme updates stay easy.
 
-## Reporting Issues
+## License
 
-We use GitHub Issues as the official bug tracker for the Vex Template. Please Search [existing issues](https://github.com/themefisher/vex-hugo/issues). It’s possible someone has already reported the same problem.
-If your problem or idea is not addressed yet, [open a new issue](https://github.com/themefisher/vex-hugo/issues)
+Vex for Apps is a fork of [Vex Hugo](https://github.com/themefisher/vex-hugo) by [Themefisher](https://themefisher.com), forked at commit `2a6af81` (August 24, 2019).
 
-## Technical Support or Questions
+- **The original theme** is licensed under [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/). See `LICENSE`.
+- **Changes in this fork** (dark mode, Hugo updates, self-hosted assets, and app page features) are licensed under the MIT License. See `LICENSE-MIT`.
 
-If you have questions or need help integrating the product please [contact us](mailto:themefisher@gmail.com) instead of opening an issue.  
+If you use this theme, please keep the credit to Themefisher in your site footer.
 
-## Licensing
-
-This Theme is released under [Creative Commons Attribution 3.0 (CC-BY-3.0) License](https://creativecommons.org/licenses/by/3.0/)
-If you want to remove the credit simply make a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GSG5G2YL3E5V4), so that we can run our contribution to hugo community.
-
-## Hire Us
-We are available for Hiring of your next HUGO project. Drop Us a mail [themefisher@gmail.com](mailto:themefisher@gmail.com)
-
-## Premium Themes
-
-| [![Biztrox](https://user-images.githubusercontent.com/37659754/54068875-6ab26e80-427b-11e9-876e-4670bdacb975.png)](https://themefisher.com/products/biztrox-hugo-template/)  | [![Bexer](https://user-images.githubusercontent.com/37659754/54068892-84ec4c80-427b-11e9-9952-5d455c259145.png)](https://themefisher.com/products/bexer-hugo-theme/) | [![Small Apps](https://user-images.githubusercontent.com/37659754/58609417-50f85480-82c9-11e9-8958-e501af844294.jpg)](https://themefisher.com/products/small-apps-hugo-app-landing-theme/) |
-|:---:|:---:|:---:|
-| **Biztrox**  | **Bexer**  | **Small Apps**  |
-| [![Dtox](https://user-images.githubusercontent.com/37659754/54068836-07284100-427b-11e9-8ff2-48eec3220a26.png)](https://themefisher.com/products/dtox-hugo-theme/) | [![Agico](https://user-images.githubusercontent.com/37659754/57753899-16aa8700-770f-11e9-9a3d-d3fc45313fbd.png)](https://themefisher.com/products/agico-hugo-theme/) | [![Airspace](https://user-images.githubusercontent.com/37659754/57754161-9d5f6400-770f-11e9-8a76-778fbb9910c4.png)](https://themefisher.com/products/airspace-hugo/) |
-| **Dtox** | **Agico** | **Airspace** |
-| [![Agen](https://user-images.githubusercontent.com/37659754/63633832-3a675c80-c670-11e9-8380-a7b5f8f82b76.png)](https://themefisher.com/products/agen-hugo-agency-template/) | [![Mega-Bundle-HUGO](https://user-images.githubusercontent.com/37659754/63633830-30ddf480-c670-11e9-8a8b-04a142f8ffc1.png)](https://themefisher.com/products/hugo-mega-bundle/) |
-| **Agen** | **Hugo Mega Bundle** |
+The original README is kept in `docs/ORIGINAL-README.md`.
